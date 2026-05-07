@@ -1,0 +1,36 @@
+/* Hide banner ads on home page */
+ytd-ad-slot-renderer,
+ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+#masthead-ad,
+#player-ads {
+    display: none !important;
+}
+
+/* Hide overlay ads in video */
+.ytp-ad-overlay-container,
+.ytp-ad-message-container {
+    display: none !important;
+}
+
+/* Hide ads in the sidebar */
+#secondary-inner ytd-ad-slot-renderer,
+#related ytd-ad-slot-renderer {
+    display: none !important;
+}
+
+/* Hide "Ad" labels on videos */
+ytd-promoted-video-renderer,
+ytd-display-ad-renderer {
+    display: none !important;
+}
+
+/* Hide ads in search results */
+ytd-ad-slot-renderer.style-scope.ytd-search {
+    display: none !important;
+}
+
+/* Premium upsell popups */
+yt-upsell-dialog-renderer,
+#premium-upsell-promo {
+    display: none !important;
+}

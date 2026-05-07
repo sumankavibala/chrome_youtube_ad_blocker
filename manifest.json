@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube AdBlocker Pro",
+  "version": "1.0",
+  "description": "Block all ads on YouTube and YouTube PWA.",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube AdBlocker Pro"
+  },
+  "icons": {
+    "16": "icons/ico_16x16.png",
+    "48": "icons/ico_48x48.png",
+    "128": "icons/ico_128x128.png"
+  }
+}
